@@ -1,1 +1,1 @@
-Welcome to the CS6112016 wiki!
+Welcome to the "CS 611 2016" wiki!
